@@ -16,7 +16,7 @@
   ```python
   class InformaticsStudent:
       def __init__(self):
-          self.name = "Even Santa"
+          self.name = "Malack99 Even"
           self.university = "National University of Timor-Leste (UNTL)"
           self.location = "Manatuto, Timor-Leste"
           self.field = "Informatics Engineering"
