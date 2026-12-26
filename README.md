@@ -1,32 +1,24 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=200&section=header&text=MALACK%20EVEN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/><h3>⚡ DEVELOPER | TECH ENTHUSIAST ⚡</h3><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D4FF&center=true&width=500&lines=Building+Ideas+Into+Reality;Code+%7C+Create+%7C+Innovate" /></div>---
-
-👨‍💻 ABOUT ME
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=200&section=header&text=MALACK%20EVEN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/><h3>⚡ DEVELOPER | TECH ENTHUSIAST ⚡</h3><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D4FF&center=true&width=500&lines=Building+Ideas+Into+Reality;Code+%7C+Create+%7C+Innovate;Never+Stop+Learning"/></div>👨‍💻 ABOUT ME
 
 - 👋 Hello, I'm Malack Even.
-- 💻 Interested in Web Development.
+- 💻 Web Development Enthusiast.
 - 🚀 Learning Programming and Technology.
-- 🌍 Based in Timor-Leste.
+- 🌍 Timor-Leste.
 - 🎯 Never Stop Learning.
-
----
 
 📊 GITHUB STATISTICS
 
-<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=axlescurial-lang&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/><br/><img width="100%" src="https://streak-stats.demolab.com?user=axlescurial-lang&theme=tokyonight&hide_border=true"/></div>---
+<div align="center">""GitHub Stats" (https://gitshine.com/card/axlescurial-lang?theme=tokyonight)" (https://gitshine.com/stats/axlescurial-lang)
 
-💻 MOST USED LANGUAGES
+</div>🏆 GITHUB ACHIEVEMENTS
 
-<div align="center"><img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axlescurial-lang&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"/></div>---
+<div align="center">""GitHub Trophies" (https://gitshine.com/trophy?username=axlescurial-lang&theme=tokyonight)" (https://github.com/axlescurial-lang)
 
-🏆 GITHUB TROPHIES
+</div>🌐 CONNECT WITH ME
 
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=axlescurial-lang&theme=tokyonight&no-frame=true&column=4"/></div>---
+<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Malack%20Even-181717?style=for-the-badge&logo=github)" (https://github.com/axlescurial-lang)
 
-📈 CONTRIBUTION ACTIVITY
-
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=axlescurial-lang&theme=tokyo-night&hide_border=true"/></div>---
-
-<div align="center">✨ CODE • CREATE • INNOVATE ✨
+</div><div align="center">✨ CODE • CREATE • INNOVATE ✨
 
 Thanks for visiting my GitHub profile!
 
