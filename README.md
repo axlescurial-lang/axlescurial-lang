@@ -51,7 +51,7 @@ Turning imagination into digital experiences.
 <a href="https://github.com/axlescurial-lang?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-C9A84C?style=for-the-badge&logo=github&logoColor=black"/>
 </a><br/><br/>
-📈 Contribution Snake
+📈 CONTRIBUTION SNAKE 
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Noro18/Noro18/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
