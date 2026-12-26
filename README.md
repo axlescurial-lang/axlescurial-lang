@@ -19,7 +19,7 @@
       def __init__(self):
           self.name = "Malack Even"
           self.university = "National University of Timor-Leste (UNTL)"
-          self.location = "Manatuto,Imale-musan Timor-Leste"
+          self.location = "Manatuto,Imale-Musan Timor-Leste"
           self.field = "Informatics Engineering"
           self.interests = [
               "Network Engineering",
