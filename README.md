@@ -4,7 +4,7 @@
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00f5ff&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Even+Santa;I+am+a+Software+Developer;Network+Enthusiast;Full-Stack+Developer;Open+Source+Lover;AI+Enthusiast)](https://git.io/typing-svg)
   
   <!-- Profile Views Counter -->
-  <img src="https://komarev.com/ghpvc/?username=Akashio28&style=for-the-badge&color=00f5ff" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=malackeven &style=for-the-badge&color=00f5ff" alt="Profile Views"/>
   
 </div>
 
@@ -65,7 +65,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashio28&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=00FFFF&line=00FFFF&point=FFFFFF&area_color=00FFFF" alt="Contribution Graph" width="50%"/>
 </div>
 
-<img src="https://gh-heat.anishroy.com/api/Akashio28/svg?theme=blue&darkMode=true&palette=0D1117,003333,006666,009999,00CCCC,00FFFF" alt="Contribution Heatmap" width="100%"/>
+<img src="https://gh-heat.anishroy.com/api/malackeven/svg?theme=blue&darkMode=true&palette=0D1117,003333,006666,009999,00CCCC,00FFFF" alt="Contribution Heatmap" width="100%"/>
 
 ## 🏆 Trophies
 
