@@ -17,7 +17,7 @@ Turning imagination into digital experiences.
 - 👨‍💻 Developer
 - 🌐 Web Development
 - 🚀 Technology Enthusiast
-- 📍 Timor-Leste
+- 📍  Timor-Leste Manatuto Imale-Musan
 
 </td>
 <td width="50%">◈ MY MINDSET
